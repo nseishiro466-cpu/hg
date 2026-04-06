@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Talk - Giao Diện Học Tập</title>
+    <style>
+        /* HỆ MÀU CHỦ ĐẠO */
+        :root {
+            --bg-deep-navy: #050a18;
+            --card-navy: #0f172a;
+            --electric-blue: #3b82f6;
+            --royal-purple: #8b5cf6;
+            --text-main: #f8fafc;
+            --text-dim: #94a3b8;
+            --accent-gradient: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background-color: var(--bg-deep-navy);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .wrapper {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* HEADER */
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: var(--card-navy);
+            border-radius: 20px;
+            border: 1px solid rgba(139, 92, 246, 0.3);
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        /* CHỦ ĐỀ THẢO LUẬN */
+        .section-title {
+            color: var(--electric-blue);
+            margin: 30px 0 20px;
+            display: flex;
+            align-items: center;
+            font-size: 1.5rem;
+        }
+
+        .section-title::before {
+            content: "";
+            width: 5px;
+            height: 25px;
+            background: var(--royal-purple);
+            margin-right: 15px;
+            display: inline-block;
+            border-radius: 10px;
+        }
+
+        .topics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+        }
+
+        .topic-item {
+            background: var(--card-navy);
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: 0.3s;
+            cursor: default;
+        }
+
+        .topic-item:hover {
+            border-color: var(--electric-blue);
+            transform: scale(1.02);
+            background: #1e293b;
+        }
+
+        /* VIDEO HƯỚNG DẪN */
+        .video-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .video-card {
+            background: linear-gradient(180deg, #1e1b4b 0%, var(--card-navy) 100%);
+            border-radius: 15px;
+            padding: 25px;
+            border: 1px solid var(--royal-purple);
+            text-align: center;
+        }
+
+        .video-link {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 25px;
+            background: var(--accent-gradient);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .video-link:hover {
+            box-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+            transform: translateY(-2px);
+        }
+
+        /* PHÁT TRIỂN KỸ NĂNG */
+        .skill-box {
+            background: rgba(59, 130, 246, 0.05);
+            border-left: 4px solid var(--electric-blue);
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 0 10px 10px 0;
+        }
+
+        .skill-box strong {
+            color: var(--royal-purple);
+            display: block;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+
+        /* LỜI NHẮN */
+        .teacher-note {
+            margin-top: 40px;
+            padding: 30px;
+            background: var(--card-navy);
+            border: 2px dashed var(--royal-purple);
+            border-radius: 20px;
+            text-align: center;
+            font-style: italic;
+            color: var(--text-dim);
+        }
+
+        .teacher-note span {
+            color: var(--electric-blue);
+            font-weight: bold;
+            font-style: normal;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: var(--text-dim);
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <header>
+        <h1>FUTURE TALK PORTAL</h1>
+        <p>Khai phá tiềm năng - Làm chủ ngôn từ</p>
+    </header>
+
+    <h2 class="section-title">Gợi ý Topic Thảo luận</h2>
+    <div class="topics-grid">
+        <div class="topic-item">1. Điểm số có thực sự phản ánh năng lực?</div>
+        <div class="topic-item">2. AI: Tiến bộ hay sự phụ thuộc?</div>
+        <div class="topic-item">3. Mạng xã hội: Lợi ích hay tác hại?</div>
+        <div class="topic-item">4. Có nên bỏ bài tập về nhà?</div>
+        <div class="topic-item">5. Thành công từ nỗ lực hay may mắn?</div>
+        <div class="topic-item">6. Đam mê hay chọn ngành "an toàn"?</div>
+        <div class="topic-item">7. Thông minh hay Chăm chỉ quan trọng hơn?</div>
+        <div class="topic-item">8. Giới trẻ có đang sống quá vội vàng?</div>
+        <div class="topic-item">9. Vì sao chúng ta cần học lịch sử?</div>
+        <div class="topic-item">10. Bạn đang đi học vì điều gì?</div>
+    </div>
+
+    <h2 class="section-title">Kỹ năng & Phong thái</h2>
+    <div class="video-container">
+        <div class="video-card">
+            <h3>Kiểm soát nỗi sợ</h3>
+            <p>Bí quyết để không còn run khi đứng trước đám đông.</p>
+            <a href="https://youtu.be/034ICVi8iJA" target="_blank" class="video-link">Xem Video Hướng dẫn</a>
+        </div>
+        <div class="video-card">
+            <h3>Nói chuyện tự tin</h3>
+            <p>5 kinh nghiệm thực tế để trình bày lưu loát.</p>
+            <a href="https://youtu.be/0DAG8ECDTvw" target="_blank" class="video-link">Xem Video Hướng dẫn</a>
+        </div>
+        <div class="video-card">
+            <h3>Ngôn ngữ cơ thể</h3>
+            <p>Cách sử dụng tay và ánh mắt để thu hút người nghe.</p>
+            <a href="https://youtu.be/xPY9EHVp_1E" target="_blank" class="video-link">Xem Video Hướng dẫn</a>
+        </div>
+    </div>
+
+    <h2 class="section-title">Cơ hội Phát triển Kỹ năng</h2>
+    <div class="skill-box">
+        <strong>Tổ chức thuyết trình</strong>
+        Thực hiện một chủ đề hoặc dự án nhỏ ngay trong Câu lạc bộ của bạn.
+    </div>
+    <div class="skill-box">
+        <strong>Tranh biện tích cực</strong>
+        Chủ động mở các cuộc thảo luận phản biện với bạn bè và trong lớp học.
+    </div>
+    <div class="skill-box">
+        <strong>Thử thách bản thân</strong>
+        Đăng ký tham gia các cuộc thi nói, hùng biện hoặc hoạt động ngoại khóa.
+    </div>
+    <div class="skill-box">
+        <strong>Phương pháp Feynman</strong>
+        Dạy lại cho người khác những gì bạn đã học để khắc sâu kiến thức.
+    </div>
+
+    <div class="teacher-note">
+        Khuyến khích học sinh chủ động tạo ra cơ hội nói trước đám đông. <br>
+        <span>Giáo viên sẽ luôn là người đồng hành và hỗ trợ bạn!</span>
+    </div>
+
+    <footer>
+        &copy; 2026 Future Talk - Designed for Excellence
+    </footer>
+</div>
+
+</body>
+</html>
